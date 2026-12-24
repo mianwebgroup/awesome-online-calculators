@@ -13,6 +13,7 @@ A curated list of high-quality, step-by-step online calculators designed for stu
 
 ## 🤖 General Symbolic Engines
 * **Wolfram|Alpha** - The standard for computational intelligence and broad mathematical queries.
+* **[MqR Calculator](https://mqmrmqr.github.io/MqR-Calculator/?edition=MqR)** - A browser-based symbolic calculator that shows domain restrictions, factorization and cancellation one step at a time.
 
 ## 🤝 How to Contribute
 If you have a free educational tool that provides step-by-step logic, feel free to open a Pull Request!
